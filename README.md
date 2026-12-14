@@ -1,5 +1,18 @@
+<div align="center">
+
 # X Solvd — Company Profile
 
+**Multi-page company website for X Solvd, a custom software, web and mobile studio, with 3D visuals and light/dark themes.**
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://company-profile-lyart-rho.vercel.app)
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+🔗 **Live:** [company-profile-lyart-rho.vercel.app](https://company-profile-lyart-rho.vercel.app)
+
+</div>
+
+---
 A multi-page company profile for X Solvd, with light and dark themes.
 
 | Route              | Page                                                              |
